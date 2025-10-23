@@ -96,18 +96,18 @@
 
 # 4. 추후 개발 일정
 ## 1) 9~10주차
-> home page 디자인 수정
-> 인트로 애니메이션 업그레이드 
+> home page 디자인 수정\
+> 인트로 애니메이션 업그레이드 \
 > 폰트 추가
 ## 2) 11~12주차
-> introduce, activity, certificate page 디자인 수정
+> introduce, activity, certificate page 디자인 수정\
 > Footer 추가
 ## 3) 13~14주차
-> project, resume page 디자인 수정
-> 반응형 지원 디자인 최적화
+> project, resume page 디자인 수정\
+> 반응형 지원 디자인 최적화\
 > 브라우저 테스트
 ## 4) 15주차
-> 코드 리팩토링 최적화
-> README 문서 최종 작성
+> 코드 리팩토링 최적화\
+> README 문서 최종 작성\
 > 최종 검토
 
