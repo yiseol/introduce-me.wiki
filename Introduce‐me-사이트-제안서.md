@@ -17,7 +17,7 @@
 * HTML
 * CSS
 * Java Screept
-* CSS Animation && Keyframes
+* CSS Animation & Keyframes
 ## 2) 페이지 구성
 ### a) 메인 페이지
 * **Home** : 각 메뉴들에 대한 간단한 소개
